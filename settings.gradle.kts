@@ -1,4 +1,4 @@
-rootProject.name = "Organise"
+rootProject.name = "IntermediateKotlinMultyplatform"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

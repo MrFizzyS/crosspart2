@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.myapplication.data.about
 
 expect class Platform() {
     val osName: String

@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.myapplication.data.about
 
 import android.content.res.Resources
 import android.os.Build
